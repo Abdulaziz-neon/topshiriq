@@ -222,11 +222,19 @@ main {
             margin-top: 50px;
         }
 
-        img {
-            width: 70px;
-            height: 10px;
+        .i-items {
+            display: flex;
+            gap: 10px;
+           padding: 0;
             margin-top: 160px;
             margin-right: 50px;
+            i{
+                border: none;
+                background-color: rgb(245, 244, 244);
+                border-radius: 50%;
+                width: 16px;
+                
+            }
         }
     }
 }
