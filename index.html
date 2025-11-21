@@ -9,7 +9,6 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
         integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
-        
 </head>
 
 <body>
@@ -17,11 +16,20 @@
         <nav>
 
             <div class="nav-child">
-                <div class="toys-car"> <img src="./img/mini-car.png" alt="">Toys</div>
-                <div>360' Showroom</div>
-                <div>About Us</div>
-                <div>Contacts</div>
-                <div><img src="./icons/language.svg" alt=""> ENG <i class="fa-solid fa-chevron-down"></i></div>
+                <div class="toys-car" data-i18n="nav.toys"> <img src="./img/mini-car.png" alt="">Toys</div>
+                <div data-i18n="nav.showroom">360' Showroom</div>
+                <div data-i18n="nav.about">About Us</div>
+                <div data-i18n="nav.contacts">Contacts</div>
+                <div class="language-selector">
+                    <img src="./icons/language.svg" alt="">
+                    <span class="current-lang">ENG</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                    <div class="language-dropdown">
+                        <div class="lang-option" data-lang="eng">ENG</div>
+                        <div class="lang-option" data-lang="uzb">UZB</div>
+                        <div class="lang-option" data-lang="rus">RUS</div>
+                    </div>
+                </div>
                 <div class="nav-btn"><button>(71) 200-70-60</button></div>
             </div>
         </nav>
@@ -33,38 +41,39 @@
                 </div>
                 <div class="home">
                     <img src="./icons/Home.png" alt="">
-                    <p>Home</p>
+                    <p data-i18n="sidebar.home">Home</p>
                 </div>
                 <div class="order">
                     <img src="./icons/info.png" alt="">
-                    <p>Click the <span>Order Now</span> button <br> and fill out the form
+                    <p data-i18n="sidebar.orderInfo">Click the <span data-i18n="sidebar.orderNow">Order Now</span>
+                        button <br> and fill out the form
                         so we <br> can
                         contact you →</p>
 
                 </div>
-                <div class="order-btn">
+                <div class="order-btn" data-i18n="sidebar.orderBtn">
                     Order Now →
                 </div>
             </div>
             <div class="right">
-                <h1>Home</h1>
+                <h1 data-i18n="main.home">Home</h1>
                 <main>
                     <div class="main-left"><i class="fa-solid fa-arrow-left"></i></div>
                     <div class="main-right"><i class="fa-solid fa-arrow-right"></i></div>
-                    <h2>Safe and beautiful toys <br> for your children</h2>
+                    <h2 data-i18n="main.heroTitle">Safe and beautiful toys <br> for your children</h2>
                     <div class="main-child">
                         <div class="main-txt">
-                            <p>
+                            <p data-i18n="main.heroText">
                                 With over 300+ expertly <br> designed projects to inspire the <br> next generation of
                                 innovators <br> and problem-solvers
                             </p>
                         </div>
-                       <div class="i-items">
-                         <i class="fa-regular fa-circle"></i>
-                        <i class="fa-regular fa-circle"></i>
-                        <i class="fa-regular fa-circle"></i>
-                        <i class="fa-regular fa-circle"></i>
-                       </div>
+                        <div class="i-items">
+                            <i class="fa-regular fa-circle"></i>
+                            <i class="fa-regular fa-circle"></i>
+                            <i class="fa-regular fa-circle"></i>
+                            <i class="fa-regular fa-circle"></i>
+                        </div>
 
                     </div>
 
@@ -73,104 +82,104 @@
                 <div class="main-child1">
                     <div class="main-box">
                         <div><img src="./img/users.png" alt=""></div>
-                        <div class="a-text"><a href="#">About Us →</a></div>
+                        <div class="a-text"><a href="#" data-i18n="main.aboutUs">About Us →</a></div>
                     </div>
                     <div class="main-box">
                         <div><img src="./img/mini-car.png" alt=""></div>
-                        <div class="a-text"><a href="#">More about toys →</a></div>
+                        <div class="a-text"><a href="#" data-i18n="main.moreToys">More about toys →</a></div>
                     </div>
                 </div>
 
                 <section class="categories">
                     <hr class="categories-top">
-                    <h1>
+                    <h1 data-i18n="categories.title">
                         Toys categories
                     </h1>
                     <div class="categories-child">
-                        <div class="box-cate">
+                        <div class="box-cate" data-modal="constructors">
                             <img src="./img/kingdom.png" alt="">
                             <div>
-                                <p class="gray-txt">
+                                <p class="gray-txt" data-i18n="categories.constructors.count">
                                     Category contains 44 toys
                                 </p>
-                                <p>
+                                <p data-i18n="categories.constructors.name">
                                     Constructors
                                 </p>
                             </div>
                         </div>
-                        <div class="box-cate">
+                        <div class="box-cate" data-modal="cars">
                             <img src="./img/car.png" alt="">
                             <div>
-                                <p class="gray-txt">
+                                <p class="gray-txt" data-i18n="categories.cars.count">
                                     Category contains 32 toys
                                 </p>
-                                <p>
+                                <p data-i18n="categories.cars.name">
                                     Cars
                                 </p>
                             </div>
                         </div>
-                        <div class="box-cate">
+                        <div class="box-cate" data-modal="girls">
                             <img src="./img/1.png" alt="">
                             <div>
-                                <p class="gray-txt">
+                                <p class="gray-txt" data-i18n="categories.girls.count">
                                     Category contains 12 toys
                                 </p>
-                                <p>
+                                <p data-i18n="categories.girls.name">
                                     Toys for girls
                                 </p>
                             </div>
                         </div>
-                        <div class="box-cate">
+                        <div class="box-cate" data-modal="mental">
                             <img src="./img/2.png" alt="">
                             <div>
-                                <p class="gray-txt">
+                                <p class="gray-txt" data-i18n="categories.mental.count">
                                     Category contains 21 toys
                                 </p>
-                                <p>
+                                <p data-i18n="categories.mental.name">
                                     Toy for mental development
                                 </p>
                             </div>
                         </div>
-                        <div class="box-cate">
+                        <div class="box-cate" data-modal="swings">
                             <img src="./img/3.png" alt="">
                             <div>
-                                <p class="gray-txt">
+                                <p class="gray-txt" data-i18n="categories.swings.count">
                                     Category contains 8 toys
                                 </p>
-                                <p>
+                                <p data-i18n="categories.swings.name">
                                     Wheelchairs and swings
                                 </p>
                             </div>
                         </div>
-                        <div class="box-cate">
+                        <div class="box-cate" data-modal="sport">
                             <img src="./img/4.png" alt="">
                             <div>
-                                <p class="gray-txt">
+                                <p class="gray-txt" data-i18n="categories.sport.count">
                                     Category contains 47 toys
                                 </p>
-                                <p>
+                                <p data-i18n="categories.sport.name">
                                     Sport toys
                                 </p>
                             </div>
                         </div>
-                        <div class="box-cate">
+                        <div class="box-cate" data-modal="military">
                             <img src="./img/5.png" alt="">
                             <div>
-                                <p class="gray-txt">
+                                <p class="gray-txt" data-i18n="categories.military.count">
                                     Category contains 86 toys
                                 </p>
-                                <p>
+                                <p data-i18n="categories.military.name">
                                     Military
                                 </p>
                             </div>
                         </div>
-                        <div class="box-cate">
+                        <div class="box-cate" data-modal="others">
                             <img src="./img/6.png" alt="">
                             <div>
-                                <p class="gray-txt">
+                                <p class="gray-txt" data-i18n="categories.others.count">
                                     Category contains 72 toys
                                 </p>
-                                <p>
+                                <p data-i18n="categories.others.name">
                                     Others
                                 </p>
                             </div>
@@ -258,7 +267,7 @@
                                             Reid Bingham
                                         </h3>
                                     </div>
-                                    <img src="./img/qoraaka.png" alt="">
+                                    <img src="./img/soqolli-aka.png" alt="">
                                 </div>
 
                             </div>
@@ -279,41 +288,16 @@
                                             Reid Bingham
                                         </h3>
                                     </div>
-                                    <img src="./img/qoraaka.png" alt="">
+                                    <img src="./img/kal-aka.png" alt="">
                                 </div>
 
                             </div>
-                            <div class="our-center-child">
+                             <div class="our-center-child">
                                 <p>
                                     My grandson has been getting eureka <br>
                                     crates for about five years and there <br>
                                     has never been any duplication. He <br>
                                     also tells me that your kits are <br>
-                                    environmentally friendly and well <br>
-                                    designed. He really loved the globe <br>
-                                    last time the stand,the rotation, and <br>
-                                    the magnifying glass.
-                                </p>
-                                <div class="our-mini">
-                                    <div>
-                                        <h4>
-                                            Futurist founder
-                                        </h4>
-                                        <h3>
-                                            Reid Bingham
-                                        </h3>
-                                    </div>
-                                    <img src="./img/qoraaka.png" alt="">
-                                </div>
-
-                            </div>
-                            <div class="our-center-child">
-                                <p>
-                                    My grandson has been getting eureka <br>
-                                    crates for about five years and there <br>
-                                    has never been any duplication. He <br>
-                                    also tells me that your kits are <br>
-                                    environmentally friendly and well <br>
 
                                 </p>
                                 <div class="our-mini">
@@ -325,20 +309,17 @@
                                             Reid Bingham
                                         </h3>
                                     </div>
-                                    <img src="./img/qoraaka.png" alt="">
+                                    <img src="./img/achkili-aka.png" alt="">
                                 </div>
 
                             </div>
-                            <div class="our-center-child">
+                             <div class="our-center-child">
                                 <p>
                                     My grandson has been getting eureka <br>
                                     crates for about five years and there <br>
                                     has never been any duplication. He <br>
                                     also tells me that your kits are <br>
-                                    environmentally friendly and well <br>
-                                    designed. He really loved the globe <br>
-                                    last time the stand,the rotation, and <br>
-                                    the magnifying glass.
+
                                 </p>
                                 <div class="our-mini">
                                     <div>
@@ -349,10 +330,14 @@
                                             Reid Bingham
                                         </h3>
                                     </div>
-                                    <img src="./img/qoraaka.png" alt="">
+                                    <img src="./img/sariq-aka.png" alt="">
                                 </div>
 
                             </div>
+                            
+                            
+
+                            
                         </div>
                         <div class="our-right"></div>
 
@@ -366,29 +351,56 @@
                         Frequently asked questions
                     </h1>
                     <div class="asked-child">
-                        <div class="asked-box1">
-                            <div>
-                                <h2>
-                                    How do I know which line to choose?
-                                </h2>
+                        <div class="faq-item open">
+                            <div class="faq-header">
+                                <span>How do I know which line to choose?</span>
                                 <i class="fa-solid fa-minus"></i>
                             </div>
-                            <p>KiwiCo subscriptions are available across flexible options. Choose from 1, 3, 6, or <br>
-                                12 month plans. And once you get started, you can switch lines, pause, or cancel <br>
-                                anytime!</p>
-
+                            <div class="faq-body">
+                                <p>KiwiCo subscriptions are available across flexible options. Choose from 1, 3, 6, or
+                                    12 month plans. Once you get started, you can switch lines, pause, or cancel
+                                    anytime!</p>
+                            </div>
                         </div>
-                        <div class="asked-boxes">
-                            <p>What’s included in each crate?</p> <i class="fa-solid fa-plus"></i>
+                        <div class="faq-item">
+                            <div class="faq-header">
+                                <span>What’s included in each crate?</span>
+                                <i class="fa-solid fa-plus"></i>
+                            </div>
+                            <div class="faq-body">
+                                <p>Every crate comes with all the materials, illustrated instructions, and online
+                                    resources you need for a successful project—no extra shopping trips required.</p>
+                            </div>
                         </div>
-                        <div class="asked-boxes">
-                            <p>Can I try out a crate before subscribing?</p> <i class="fa-solid fa-plus"></i>
+                        <div class="faq-item">
+                            <div class="faq-header">
+                                <span>Can I try out a crate before subscribing?</span>
+                                <i class="fa-solid fa-plus"></i>
+                            </div>
+                            <div class="faq-body">
+                                <p>Absolutely! You can purchase a single crate to experience the quality first and then
+                                    upgrade to an ongoing subscription whenever you’re ready.</p>
+                            </div>
                         </div>
-                        <div class="asked-boxes">
-                            <p>How much does a subscription cost?</p> <i class="fa-solid fa-plus"></i>
+                        <div class="faq-item">
+                            <div class="faq-header">
+                                <span>How much does a subscription cost?</span>
+                                <i class="fa-solid fa-plus"></i>
+                            </div>
+                            <div class="faq-body">
+                                <p>Plans start with monthly payments, with extra savings on 3, 6, and 12-month
+                                    commitments. Prices vary slightly depending on the line you select.</p>
+                            </div>
                         </div>
-                        <div class="asked-boxes">
-                            <p>Where do you ship?</p> <i class="fa-solid fa-plus"></i>
+                        <div class="faq-item">
+                            <div class="faq-header">
+                                <span>Where do you ship?</span>
+                                <i class="fa-solid fa-plus"></i>
+                            </div>
+                            <div class="faq-body">
+                                <p>We ship worldwide with tracking. Delivery times vary by region, but we’ll always keep
+                                    you updated with real-time notifications once your crate is on the way.</p>
+                            </div>
                         </div>
                     </div>
                     <hr class="asked-bottom">
@@ -516,6 +528,20 @@
 
 
 
+    </div>
+    <div id="toyModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-body">
+                <img class="modal-image" src="" alt="">
+                <h2 class="modal-title"></h2>
+                <p class="modal-description"></p>
+                <div class="modal-details">
+                    <p class="modal-count"></p>
+                    <button class="modal-order-btn" data-i18n="modal.order">Order Now →</button>
+                </div>
+            </div>
+        </div>
     </div>
 
     <script src="./app.js"></script>
